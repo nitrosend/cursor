@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.1
+
+- A brand's automatic Nitrosend sender is `<name>@nitrosend.net`, no longer `hello@<name>.nitrosend.net`. `nitrosend-setup` describes the new address and selects it with `select_brand_subdomain` alone: the `local_part` choice is gone, because the name is the address.
+- After setup, `nitrosend-setup` tells the user their plan once: it relays `billing.plan_note.summary` from `nitro_get_status` in the user's language with the plans link, and brings it up again only if they ask, get near a limit, or the summary changes.
+- Bump the Cursor and Grok Build manifests to 1.4.1.
+
 ## 1.4.0
 
 - Ship 21 skills, up from 8: the 20 skills of the Nitrosend Claude plugin (2.3.0) plus `email-marketing-bible`. New: `email-brand-kit`, `welcome-email-series`, `abandoned-cart-emails`, `contacts-and-segments`, `signup-form-builder`, `email-platform-migration`, `mailchimp-migration`, `klaviyo-migration`, `email-integrations`, `shopify-email-marketing`, `shared-email-inbox`, `email-deliverability-check` and `agency-client-email`. `setup` and `analytics` are now `nitrosend-setup` and `nitrosend-analytics`.
